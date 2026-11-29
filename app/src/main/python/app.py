@@ -11,10 +11,10 @@ try:
     from telegram import Update
     from telegram.ext import Application, CommandHandler, ContextTypes
 except ImportError:
-    import subprocess
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "python-telegram-bot"])
-    from telegram import Update
-    from telegram.ext import Application, CommandHandler, ContextTypes
+    Update = object
+    Application = object
+    CommandHandler = object
+    ContextTypes = object
 
 # ============================================================
 # 1. إعدادات السيرفر والتليجرام
