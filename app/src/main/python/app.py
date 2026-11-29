@@ -591,6 +591,6 @@ def api_status():
         "success": is_success
     })
 
-if __name__ == '__main__':
+if _name_ == '_main_':
     threading.Thread(target=run_telegram_bot, daemon=True).start()
     app.run(host='0.0.0.0', port=8080, debug=False, use_reloader=False)
