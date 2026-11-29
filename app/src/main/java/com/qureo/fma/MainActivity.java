@@ -1,3 +1,5 @@
+package com.qureo.fma;
+
 import android.app.Activity;
 import android.os.Bundle;
 import android.webkit.WebChromeClient;
